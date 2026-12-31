@@ -42,7 +42,7 @@ function decide(it, S, codes, used, state) {
   if (!req || req.v !== 1 || typeof req.did !== 'string' || !/^[A-Za-z0-9_-]{16,64}$/.test(req.did)) return out;
   let epk, n, c; try { epk = b64(req.epk); n = b64(req.n); c = b64(req.c); } catch (e) { return out; }
   if (epk.length !== 32 || n.length !== 24 || c.length < 16 || c.length > 200) return out;
-  const reply = o => { out.body = encryptTo(epk, S.boxSk, o); return out; };
+  const reply = o => { console.log("DBG_DECIDE", JSON.stringify({ok:o.ok,error:o.error||null})); out.body = encryptTo(epk, S.boxSk, o); return out; };
   const pt = nacl.box.open(c, n, epk, S.boxSk);
   if (!pt) return out;                                   // not encrypted for us: ignore silently
   const parts = Buffer.from(pt).toString('utf8').split('|');
@@ -55,7 +55,7 @@ function decide(it, S, codes, used, state) {
   else return reply({ ok: false, error: 'invalid' });
   const payload = b64u(Buffer.from(JSON.stringify({ v: 1, tier: 'premium', did, cid: h.slice(0, 8), iat: Math.floor(Date.now() / 1000) })));
   const sig = nacl.sign.detached(new Uint8Array(Buffer.from(payload, 'ascii')), S.signSk);
-  return reply({ ok: true, token: payload + '.' + b64u(sig) });
+  console.log("DBG_DECIDE_ACCEPT"); return reply({ ok: true, token: payload + '.' + b64u(sig) });
 }
 async function phase1() {
   const S = secrets(), codes = loadCodes();
