@@ -1,10 +1,10 @@
 {
- "rev": 34,
+ "rev": 35,
  "css": "",
  "overrides": [],
  "banner": null,
  "html": "",
  "head": "",
- "js": "document.addEventListener('click',function(e){if(e.target&&e.target.id==='nyro-ads-close'){var a=document.getElementById('nyro-ads');if(a)a.remove();}});",
+ "js": "",
  "bodyClass": ""
 }
