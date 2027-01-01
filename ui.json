@@ -1,6 +1,6 @@
 {
- "rev": 17,
- "css": "",
+ "rev": 18,
+ "css": ".cd,.nyro-card{border-radius:50%!important;width:11rem!important;height:11rem!important;padding:0!important;overflow:hidden;display:flex!important;align-items:center!important;justify-content:center!important}.cd canvas,.nyro-card img{border-radius:50%!important;width:100%!important;height:100%!important;object-fit:cover!important;margin:0!important}",
  "overrides": [],
  "banner": null,
  "html": "",
