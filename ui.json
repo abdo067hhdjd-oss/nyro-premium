@@ -1,9 +1,9 @@
 {
- "rev": 33,
+ "rev": 34,
  "css": "",
  "overrides": [],
  "banner": null,
- "html": "<div class='nyro-snow'><span>Ã¢ÂÂ</span><span>Ã¢ÂÂ</span><span>Ã¢ÂÂ</span><span>Ã¢ÂÂ</span><span>Ã¢ÂÂ</span><span>Ã¢ÂÂ</span><span>Ã¢ÂÂ</span><span>Ã¢ÂÂ</span><span>Ã¢ÂÂ</span><span>Ã¢ÂÂ</span><span>Ã¢ÂÂ</span><span>Ã¢ÂÂ</span><span>Ã¢ÂÂ</span><span>Ã¢ÂÂ</span><span>Ã¢ÂÂ</span><span>Ã¢ÂÂ</span><span>Ã¢ÂÂ</span><span>Ã¢ÂÂ</span><span>Ã¢ÂÂ</span><span>Ã¢ÂÂ</span><span>Ã¢ÂÂ</span><span>Ã¢ÂÂ</span><span>Ã¢ÂÂ</span><span>Ã¢ÂÂ</span></div>",
+ "html": "",
  "head": "",
  "js": "document.addEventListener('click',function(e){if(e.target&&e.target.id==='nyro-ads-close'){var a=document.getElementById('nyro-ads');if(a)a.remove();}});",
  "bodyClass": ""
