@@ -1,6 +1,6 @@
 {
- "rev": 19,
- "css": "",
+ "rev": 20,
+ "css": ".ghost,.vr,.logo,.bell{display:none!important}.hd{top:2.5rem!important;height:9rem!important;left:1.2rem!important;right:1.2rem!important;overflow:visible!important}.hd::after{content:'';position:absolute;left:-1rem;right:-1rem;top:0;bottom:-1rem;background-image:url('https://raw.githubusercontent.com/abdo067hhdjd-oss/nyro-premium/HEAD/assets/christmas.png');background-size:contain;background-repeat:no-repeat;background-position:center bottom;mix-blend-mode:screen;pointer-events:none;z-index:60}",
  "overrides": [],
  "banner": null,
  "html": "",
