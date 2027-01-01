@@ -1,0 +1,10 @@
+{
+ "rev": 1,
+ "css": "",
+ "overrides": [],
+ "banner": {
+  "enabled": true,
+  "text": "مرحبًا — اختبار التحكم عن بُعد",
+  "color": "#ff9900"
+ }
+}
