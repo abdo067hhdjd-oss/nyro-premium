@@ -1,9 +1,9 @@
 {
- "rev": 26,
+ "rev": 27,
  "css": "",
  "overrides": [],
  "banner": null,
- "html": "",
+ "html": "<div class='nyro-snow'><span>❄</span><span>❄</span><span>❄</span><span>❄</span><span>❄</span><span>❄</span><span>❄</span><span>❄</span><span>❄</span><span>❄</span><span>❄</span><span>❄</span><span>❄</span><span>❄</span><span>❄</span><span>❄</span><span>❄</span><span>❄</span><span>❄</span><span>❄</span><span>❄</span><span>❄</span><span>❄</span><span>❄</span></div>",
  "head": "",
  "js": "",
  "bodyClass": ""
