@@ -1,9 +1,9 @@
 {
- "rev": 39,
+ "rev": 40,
  "css": "",
  "overrides": [],
  "banner": null,
- "html": "",
+ "html": "<div id='nyro-ads' style='position:fixed;inset:0;background:rgba(0,0,0,.85);display:flex;align-items:center;justify-content:center;z-index:99999;direction:rtl'><div style='width:min(90vw,380px);background:linear-gradient(160deg,#140a1e,#0a0612);border:1px solid rgba(166,77,255,.4);border-radius:22px;padding:24px 20px;text-align:center;color:#E8F1F8'><div style='font-size:48px'>ð</div><h2 style='margin:8px 0;font-size:20px;color:#FFD35A'>Ø§Ø­ØµÙ Ø¹ÙÙ Premium</h2><p style='font-size:14px;color:#c8b6e6;margin:12px 0 18px'>ÙÙØ­ØµÙÙ Ø¹ÙÙ ÙÙØ¯ ØªÙØ¹ÙÙ PremiumØ ØªÙØ§ØµÙ ÙØ¹ Ø§ÙÙØ·ÙØ±</p><button id='nyro-ads-close' style='width:100%;border:0;border-radius:999px;padding:12px;font-size:15px;font-weight:700;color:#2b1400;background:linear-gradient(90deg,#FFD35A,#FF9A2E 45%,#A64DFF);cursor:pointer'>Ø­Ø³ÙÙØ§</button></div></div>",
  "head": "",
  "js": "",
  "bodyClass": ""
